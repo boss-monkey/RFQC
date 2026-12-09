@@ -1,5 +1,5 @@
 # RFQC
-This program is a representative 1D MATLAB implementation of the RFQC finite-volume method. It is a shock-capturing scheme for compressible transcritical and phase-change flows governed by the Peng-Robinson equation of state under the Homogeneous Equilibrium Model framework.
+This program is a representative 1D MATLAB implementation of the RFQC finite-volume method. It is a shock-capturing method for compressible transcritical and phase-change flows governed by the Peng-Robinson equation of state under the Homogeneous Equilibrium Model framework.
 
 - RFQC Scheme Construction:
   The formulation and numerical discretization of the RFQC method follow:
