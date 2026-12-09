@@ -1,4 +1,4 @@
-1D RFQC Finite-Volume Solver for Transcritical and Phase-Change Flows
+1D RFQC Finite-Volume method for Transcritical and Phase-Change Flows
 
 
 1. OVERVIEW
