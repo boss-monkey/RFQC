@@ -12,7 +12,7 @@ This program is a representative 1D MATLAB implementation of the RFQC finite-vol
 
 - Regularization Strategy:
   The localized initial-value regularization used to suppress the Liquid-Upwind Anomaly (LUA) follows:  
-  H. Bai, W. Xie, Y. Yang, P. Yi, M. Sun H. Bai, Y. Yang, W. Xie, P. Yi, M. Sun. (2026), "How to Recover Oscillation-Free Pressure for Real Fluids in Finite-Volume Methods: The RFQC Method and Its Liquid-Upwind Anomaly".
+  H. Bai, Y. Yang, W. Xie, P. Yi, M. Sun. (2026), "How to Recover Oscillation-Free Pressure for Real Fluids in Finite-Volume Methods: The RFQC Method and Its Liquid-Upwind Anomaly".
 
 2. REQUIREMENTS & USAGE
 --------------------------------------------------------------------------------
